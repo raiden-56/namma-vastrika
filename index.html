@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Namma Vastrika — Handloom Silk House</title>
+  <meta name="description" content="Namma Vastrika brings the handlooms of the South home: Kanjivaram, Mysore and Banarasi silks in heritage colours, bordered in real zari and finished by hand.">
+  <meta name="theme-color" content="#06302d">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/sections.css">
+</head>
+<body>
+
+  <!-- shapes shared by the arches on the page -->
+  <svg class="defs" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <clipPath id="clip-gopuram" clipPathUnits="objectBoundingBox">
+        <path d="M0,1V0.43H0.06V0.37C0.06,0.25 0.22,0.22 0.36,0.13C0.44,0.08 0.485,0.04 0.5,0C0.515,0.04 0.56,0.08 0.64,0.13C0.78,0.22 0.94,0.25 0.94,0.37V0.43H1V1Z"/>
+      </clipPath>
+      <clipPath id="clip-cusp" clipPathUnits="objectBoundingBox">
+        <path d="M0,1V0.4Q0,0.27 0.115,0.25Q0.125,0.13 0.3,0.115Q0.33,0.02 0.5,0Q0.67,0.02 0.7,0.115Q0.875,0.13 0.885,0.25Q1,0.27 1,0.4V1Z"/>
+      </clipPath>
+    </defs>
+  </svg>
+
+  <a class="skip" href="#moods">Skip to the collection</a>
+
+  <!-- ================================================================ NAV -->
+  <header class="nav" id="nav">
+    <a class="brand" href="#home" aria-label="Namma Vastrika, home">
+      <span class="brand__mark" data-icon="lotus"></span>
+      <span class="brand__text">
+        <span class="brand__name">Namma Vastrika</span>
+        <span class="brand__tag">Handloom Silk House</span>
+      </span>
+    </a>
+
+    <nav class="nav__links" id="navLinks" aria-label="Sections">
+      <a href="#home" class="is-active">Home</a>
+      <a href="#look">Try the Look</a>
+      <a href="#silk">Pick a Silk</a>
+      <a href="#rack">The Rack</a>
+      <a href="#muse">The Muse</a>
+      <a href="#bridal">Bridal</a>
+      <a href="#weave">The Weave</a>
+      <a href="#visit" class="nav__book" data-book="auto"><span data-icon="whatsapp"></span>Book on WhatsApp</a>
+    </nav>
+
+    <div class="nav__actions">
+      <button class="icon-btn" type="button" data-drawer="wish" aria-label="Wishlist">
+        <span data-icon="heart"></span><span class="badge" data-count="wish" hidden>0</span>
+      </button>
+      <button class="icon-btn" type="button" data-drawer="bag" aria-label="Bag">
+        <span data-icon="bag"></span><span class="badge" data-count="bag" hidden>0</span>
+      </button>
+      <button class="icon-btn nav__wa" type="button" data-book="auto" aria-label="Book on WhatsApp" title="Book on WhatsApp">
+        <span data-icon="whatsapp"></span>
+      </button>
+      <a class="btn btn--gold btn--sm nav__visit" href="#visit">
+        <span>Visit the Store</span><span class="btn__dot" data-icon="arrow"></span>
+      </a>
+      <button class="icon-btn nav__menu" type="button" id="navMenu" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">
+        <span data-icon="menu"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============================================================= HERO -->
+    <section class="hero" id="home" data-nav="home">
+      <div class="hero__silk" id="heroSilk" aria-hidden="true"></div>
+      <div class="hero__kolam" aria-hidden="true"></div>
+
+      <div class="hero__inner">
+        <div class="hero__copy">
+          <p class="hero__eyebrow"><span class="dot"></span>Handwoven silk · Pure zari · Finished by hand</p>
+          <h1 class="hero__title">
+            <span class="line">Namma looms,</span>
+            <span class="line">your <em>heirloom.</em></span>
+          </h1>
+          <p class="hero__lede">Namma Vastrika brings the handlooms of the South home: Kanjivaram, Mysore and Banarasi silks in heritage colours, bordered in real zari and finished by hand.</p>
+          <div class="hero__cta">
+            <a class="btn btn--gold" href="#look"><span>Try the Look</span><span class="btn__dot" data-icon="arrow-up"></span></a>
+            <a class="btn btn--line" href="#rack"><span>Browse the Rack</span><span class="btn__dot" data-icon="arrow-up"></span></a>
+          </div>
+          <ul class="hero__facts">
+            <li><a href="#look"><b>8</b><span>looks styled<br>head to toe</span></a></li>
+            <li><a href="#rack"><b>25</b><span>pieces on<br>the rail</span></a></li>
+            <li><a href="#bridal"><b>7</b><span>bridal silks for<br>the muhurtham</span></a></li>
+          </ul>
+        </div>
+
+        <div class="hero__stage" aria-hidden="true">
+          <div class="hero__halo"></div>
+          <figure class="jharokha jharokha--left"><div class="jharokha__pic" id="heroLeft"></div></figure>
+          <figure class="jharokha jharokha--main"><div class="jharokha__pic" id="heroMain"></div></figure>
+          <figure class="jharokha jharokha--right"><div class="jharokha__pic" id="heroRight"></div></figure>
+          <div class="hero__seal">
+            <svg viewBox="0 0 120 120">
+              <defs><path id="sealPath" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs>
+              <text><textPath href="#sealPath" startOffset="0">NAMMA VASTRIKA · HANDWOVEN · PURE ZARI · SILK ·</textPath></text>
+            </svg>
+            <span class="hero__seal-mark" data-icon="lotus"></span>
+          </div>
+        </div>
+      </div>
+
+      <a class="hero__chip" href="#rack" id="heroChip">
+        <span class="hero__chip-pic" id="heroChipPic"></span>
+        <span class="hero__chip-text">
+          <small>On the rail today</small>
+          <b id="heroChipName">Temple Gold Brocade</b>
+          <i id="heroChipPrice">₹32,000</i>
+        </span>
+        <span class="hero__chip-go" data-icon="arrow"></span>
+      </a>
+    </section>
+
+    <!-- ======================================================== SIX MOODS -->
+    <section class="moods section" id="moods">
+      <div class="section__head section__head--split">
+        <div>
+          <p class="eyebrow">The Namma Vastrika Archive</p>
+          <h2 class="title">Six Moods. <span class="grad">Timeless Drapes</span></h2>
+        </div>
+        <p class="section__note">Woven by hand, worn for a lifetime. Six silk stories, from quiet mornings to festive evenings.</p>
+      </div>
+      <div class="moods__row" id="moodsRow"></div>
+    </section>
+
+    <!-- ===================================================== TRY THE LOOK -->
+    <section class="look" id="look" data-nav="look">
+      <div class="look__stage">
+        <div class="look__head">
+          <p class="eyebrow">Styled head to toe</p>
+          <h2 class="title title--xl">Try the <span class="grad">Look.</span></h2>
+          <p class="look__sub">Eight looks, styled head to toe. Tap a look to see the pieces.</p>
+        </div>
+        <div class="look__track" id="lookTrack" tabindex="0" role="listbox" aria-label="Styled looks"></div>
+        <div class="look__bar">
+          <button class="plain-arrow" type="button" id="lookPrev" aria-label="Previous look"><span data-icon="arrow-left"></span></button>
+          <div class="look__meter"><span id="lookMeter"></span></div>
+          <p class="look__count" id="lookCount" aria-live="polite"></p>
+          <p class="look__hint"><span class="dot"></span>Scroll or drag</p>
+          <button class="plain-arrow" type="button" id="lookNext" aria-label="Next look"><span data-icon="arrow"></span></button>
+        </div>
+      </div>
+
+      <aside class="look__panel" aria-label="Pieces in this look">
+        <h3 class="look__panel-title">In this look</h3>
+        <ul class="look__list" id="lookList"></ul>
+        <div class="look__bundle">
+          <div>
+            <p class="look__bundle-title">Complete the look</p>
+            <p class="look__bundle-note" id="lookBundleNote"></p>
+          </div>
+          <p class="look__bundle-price"><s id="lookWas"></s><b id="lookNow"></b></p>
+        </div>
+        <div class="look__buy">
+          <button class="btn btn--deep" type="button" id="lookAdd"><span>Add full look to bag</span><span class="btn__dot" data-icon="cart"></span></button>
+          <button class="icon-btn icon-btn--ring" type="button" id="lookWish" aria-label="Save this look" aria-pressed="false"><span data-icon="heart"></span></button>
+        </div>
+      </aside>
+    </section>
+
+    <!-- ====================================================== PICK A SILK -->
+    <section class="silk section" id="silk" data-nav="silk">
+      <div class="section__head section__head--split">
+        <h2 class="title title--xl">Pick a <span class="grad">Silk</span></h2>
+        <p class="section__note">Tilt a card, press it, poke the silk. Hit <span class="inline-plus" data-icon="plus"></span> to drop a saree into your bag.</p>
+      </div>
+      <div class="silk__fan" id="silkFan"></div>
+    </section>
+
+    <!-- ========================================================= THE RACK -->
+    <section class="rack section" id="rack" data-nav="rack">
+      <div class="rack__head">
+        <p class="eyebrow eyebrow--center">The Collection</p>
+        <h2 class="title title--center">Every silk, <span class="grad grad--flip">on the rail.</span></h2>
+        <div class="rack__chips" id="rackChips" role="tablist" aria-label="Filter the rail"></div>
+      </div>
+
+      <div class="rack__floor" id="rackFloor">
+        <div class="rack__rail" id="rackRail">
+          <div class="rack__rod"></div>
+          <div class="rack__items" id="rackItems"></div>
+        </div>
+        <p class="rack__label" id="rackLabel" aria-live="polite">&nbsp;</p>
+
+        <div class="rack__detail" id="rackDetail" hidden>
+          <button class="rack__close" type="button" id="rackClose">Close <span data-icon="close"></span></button>
+          <button class="round-arrow rack__nav rack__nav--prev" type="button" id="rackPrev" aria-label="Previous piece"><span data-icon="arrow-left"></span></button>
+          <button class="round-arrow rack__nav rack__nav--next" type="button" id="rackNext" aria-label="Next piece"><span data-icon="arrow"></span></button>
+          <div class="rack__hero" id="rackHero"></div>
+          <div class="rack__info">
+            <h3 class="rack__name" id="rackName"></h3>
+            <p class="rack__price" id="rackPrice"></p>
+            <div class="seg" role="group" aria-label="View">
+              <button type="button" class="is-on" data-view="front">Front</button>
+              <button type="button" data-view="back">Back</button>
+            </div>
+            <div class="rack__sizes" id="rackSizes" role="group" aria-label="Size"></div>
+            <div class="rack__buy">
+              <button class="rack__add" type="button" id="rackAdd" disabled>Select a size</button>
+              <button class="icon-btn icon-btn--ring" type="button" id="rackWish" aria-label="Save this piece" aria-pressed="false"><span data-icon="heart"></span></button>
+            </div>
+            <button class="rack__avail" type="button" id="rackAsk">Check availability on WhatsApp</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="rack__foot">
+        <p id="rackCount"></p>
+        <p>Illustrated pieces · Demo collection</p>
+      </div>
+    </section>
+
+    <!-- ======================================================== MUSE FILM -->
+    <section class="film" id="muse" data-nav="muse">
+      <div class="film__col film__col--left" id="filmLeft" aria-hidden="true"></div>
+      <div class="film__centre">
+        <p class="eyebrow eyebrow--center eyebrow--gold">The Muse Film</p>
+        <h2 class="title title--center">Feel the <span class="grad">drape</span></h2>
+        <div class="film__frame">
+          <span class="film__corner film__corner--tl"></span><span class="film__corner film__corner--tr"></span>
+          <span class="film__corner film__corner--bl"></span><span class="film__corner film__corner--br"></span>
+          <div class="film__screen" id="filmScreen"></div>
+          <button class="film__sound" type="button" id="filmSound" aria-pressed="false"><span class="eq"><i></i><i></i><i></i></span><span id="filmSoundText">Sound off</span></button>
+        </div>
+        <a class="btn btn--deep film__buy" href="#rack"><span>Purchase the Collection</span><span class="btn__dot" data-icon="arrow-up"></span></a>
+      </div>
+      <div class="film__col film__col--right" id="filmRight" aria-hidden="true"></div>
+    </section>
+
+    <!-- ======================================================= MUSE REELS -->
+    <section class="reels section" id="reels">
+      <div class="section__head section__head--split">
+        <div>
+          <p class="eyebrow eyebrow--double">The Muse Reels</p>
+          <h2 class="title title--xl">Silk, <span class="grad grad--flip">in motion.</span></h2>
+        </div>
+        <div class="reels__side">
+          <p class="section__note">Five drapes filmed the way they are lived in: lamp rooms, temple lanes, a morning by the sea. Tap the centre reel to watch it full screen, with sound.</p>
+          <div class="reels__ctrl">
+            <button class="round-arrow" type="button" id="reelPrev" aria-label="Previous reel"><span data-icon="left"></span></button>
+            <button class="round-arrow round-arrow--solid" type="button" id="reelPause" aria-label="Pause reels" aria-pressed="false"><span data-icon="pause"></span></button>
+            <button class="round-arrow" type="button" id="reelNext" aria-label="Next reel"><span data-icon="right"></span></button>
+          </div>
+        </div>
+      </div>
+      <div class="reels__arc" id="reelArc"></div>
+    </section>
+
+    <!-- =========================================================== BRIDAL -->
+    <section class="bridal section" id="bridal" data-nav="bridal">
+      <div class="bridal__head">
+        <p class="eyebrow eyebrow--center">For the muhurtham and every vow after</p>
+        <h2 class="title title--center">The Bridal <span class="grad">Collection</span></h2>
+      </div>
+      <div class="bridal__arc" id="bridalArc"></div>
+      <div class="bridal__info">
+        <h3 class="bridal__name" id="bridalName"></h3>
+        <p class="bridal__note" id="bridalNote"></p>
+        <p class="bridal__price" id="bridalPrice"></p>
+        <div class="bridal__ctrl">
+          <button class="round-arrow" type="button" id="bridalPrev" aria-label="Previous saree"><span data-icon="arrow-left"></span></button>
+          <button class="btn btn--deep btn--plain" type="button" id="bridalAdd"><span>Add to cart</span></button>
+          <button class="icon-btn icon-btn--ring" type="button" id="bridalWish" aria-label="Save this saree" aria-pressed="false"><span data-icon="heart"></span></button>
+          <button class="round-arrow" type="button" id="bridalNext" aria-label="Next saree"><span data-icon="arrow"></span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================== THE WEAVE -->
+    <section class="weave" id="weave" data-nav="weave">
+      <div class="weave__inner">
+        <div class="weave__copy">
+          <p class="eyebrow eyebrow--onDark">The Weave</p>
+          <h2 class="title title--onDark">Thread by thread, <em>by hand.</em></h2>
+          <ol class="weave__steps" id="weaveSteps"></ol>
+        </div>
+        <figure class="weave__pic">
+          <div class="jharokha jharokha--weave"><div class="jharokha__pic" id="weavePic"></div></div>
+        </figure>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================= FOOTER -->
+  <footer class="foot" id="visit">
+    <div class="foot__inner">
+      <div class="foot__brand">
+        <a class="brand brand--foot" href="#home" aria-label="Namma Vastrika, home">
+          <span class="brand__mark" data-icon="lotus"></span>
+          <span class="brand__text">
+            <span class="brand__name">Namma Vastrika</span>
+            <span class="brand__tag">Handloom Silk House</span>
+          </span>
+        </a>
+        <p>Our looms, your heirloom. Handwoven silk in heritage colours, bordered in real zari and finished by hand.</p>
+      </div>
+      <nav class="foot__links" aria-label="Footer">
+        <h4>Explore</h4>
+        <a href="#look">Try the Look</a>
+        <a href="#silk">Pick a Silk</a>
+        <a href="#rack">The Rack</a>
+        <a href="#muse">The Muse</a>
+        <a href="#bridal">Bridal</a>
+      </nav>
+      <div class="foot__visit">
+        <h4>Visit the store</h4>
+        <address id="storeAddress"></address>
+        <p id="storeHours"></p>
+        <p id="storeContact"></p>
+        <button class="btn btn--gold btn--sm foot__book" type="button" data-book="visit">
+          <span>Book a visit on WhatsApp</span><span class="btn__dot" data-icon="whatsapp"></span>
+        </button>
+      </div>
+    </div>
+    <p class="foot__fine">© <span id="year"></span> Namma Vastrika. Demo collection: lifestyle photographs from Unsplash, rack pieces illustrated.</p>
+  </footer>
+
+  <!-- ============================================================= TICKER -->
+  <div class="ticker" aria-hidden="true"><div class="ticker__run" id="tickerRun"></div></div>
+
+  <!-- ====================================================== BAG / WISHLIST -->
+  <div class="drawer" id="drawer" hidden>
+    <div class="drawer__veil" data-close></div>
+    <aside class="drawer__panel" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+      <header class="drawer__head">
+        <h3 id="drawerTitle">Your bag</h3>
+        <button class="icon-btn icon-btn--ring" type="button" data-close aria-label="Close"><span data-icon="close"></span></button>
+      </header>
+      <ul class="drawer__list" id="drawerList"></ul>
+      <footer class="drawer__foot" id="drawerFoot"></footer>
+    </aside>
+  </div>
+
+  <!-- ==================================================== BOOK ON WHATSAPP -->
+  <div class="drawer" id="book" hidden>
+    <div class="drawer__veil" data-book-close></div>
+    <aside class="drawer__panel" role="dialog" aria-modal="true" aria-labelledby="bookTitle">
+      <header class="drawer__head">
+        <h3 id="bookTitle">Book a store visit</h3>
+        <button class="icon-btn icon-btn--ring" type="button" data-book-close aria-label="Close"><span data-icon="close"></span></button>
+      </header>
+      <form class="book" id="bookForm" novalidate>
+        <div class="book__body">
+          <div class="seg book__seg" role="group" aria-label="What would you like to book?">
+            <button type="button" data-mode="order">My bag</button>
+            <button type="button" data-mode="visit">A store visit</button>
+          </div>
+
+          <div class="book__sum" id="bookSum"></div>
+
+          <label class="field"><span>Your name</span>
+            <input type="text" id="bookName" name="name" autocomplete="name" maxlength="60">
+          </label>
+
+          <div class="field field--pick" role="radiogroup" aria-labelledby="bookHow" data-for="order">
+            <span id="bookHow">How would you like it?</span>
+            <label><input type="radio" name="how" value="deliver" checked><span>Deliver to me</span></label>
+            <label><input type="radio" name="how" value="collect"><span>I will collect at the store</span></label>
+          </div>
+          <label class="field" id="bookPlaceWrap"><span>City and PIN code</span>
+            <input type="text" id="bookPlace" name="place" autocomplete="off" maxlength="60">
+          </label>
+
+          <div class="field-row" data-for="visit">
+            <label class="field"><span>Day</span><input type="date" id="bookDay" name="day"></label>
+            <label class="field"><span>Time</span><select id="bookSlot" name="slot"></select></label>
+          </div>
+          <label class="field" data-for="visit"><span>Shopping for</span><select id="bookFor" name="occasion"></select></label>
+          <label class="check" id="bookSavedWrap"><input type="checkbox" id="bookSaved" checked><span id="bookSavedText"></span></label>
+
+          <label class="field"><span>Anything else? <i>(optional)</i></span>
+            <textarea id="bookNote" name="note" rows="2" maxlength="300"></textarea>
+          </label>
+          <p class="book__err" id="bookErr" role="alert" hidden></p>
+        </div>
+        <footer class="drawer__foot">
+          <button class="btn btn--deep btn--plain book__send" type="submit"><span data-icon="whatsapp"></span><span>Send on WhatsApp</span></button>
+          <small>WhatsApp opens with your message ready to send. Nothing is booked, and no payment is taken, until we reply there to confirm.</small>
+        </footer>
+      </form>
+    </aside>
+  </div>
+
+  <!-- ======================================================== REEL VIEWER -->
+  <div class="viewer" id="viewer" hidden>
+    <button class="viewer__close" type="button" id="viewerClose" aria-label="Close reel"><span data-icon="close"></span></button>
+    <div class="viewer__reel" id="viewerReel"></div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/cutout.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/book.js"></script>
+  <script src="js/sections.js"></script>
+</body>
+</html>
