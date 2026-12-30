@@ -6,6 +6,8 @@ The Muse film and reels, Bridal, The Weave).
 
 It is a plain static site. There is nothing to install and nothing to build.
 
+**Live site:** <https://raiden-56.github.io/namma-vastrika/>
+
 ## Run it
 
 Any static file server works. With Python:
@@ -21,10 +23,21 @@ The site was checked through a local server like this one. Opening
 `index.html` by double-click should also work, but that was not tested.
 The lifestyle photos and the fonts load from the internet, so it needs a connection.
 
-To put it online, upload the folder as it is to any static host
-(Netlify, Vercel, GitHub Pages, cPanel, Azure Static Web Apps). On GitHub:
-repository **Settings → Pages → Deploy from a branch**, pick the branch and
-the `/ (root)` folder, and save.
+## Publishing
+
+The live site is served by GitHub Pages from the `gh-pages` branch of this
+repository; `master` holds the same files. To publish a change, commit it on
+`master` and push both branches together:
+
+```powershell
+git push origin master master:gh-pages
+```
+
+GitHub rebuilds the site in about a minute. The empty `.nojekyll` file tells
+GitHub Pages to serve the files exactly as they are, so keep it.
+
+The folder also works as it is on any other static host (Netlify, Vercel,
+cPanel, Azure Static Web Apps).
 
 ## Booking on WhatsApp
 
