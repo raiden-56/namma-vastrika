@@ -38,11 +38,11 @@ so the customer presses send and you answer in the same chat.
 | **Book a visit** (top bar, footer, wishlist) | Day, time, occasion, name, and the saved pieces to keep ready |
 | The Rack → **Check availability on WhatsApp** | A one-line question about that piece and size |
 
-Set your number in `js/data.js` → `store.whatsapp`, country code first and
-digits only (`'919876543210'`). **It is empty until you fill it in**, and
-while it is empty WhatsApp opens and asks the sender which chat to use. That
-is deliberate: a made-up number would deliver your customers' messages to a
-stranger.
+The number that receives the bookings is `store.whatsapp` in `js/data.js`:
+digits only, country code first (91 for India, then the ten-digit number).
+Every booking button messages that number, so it must be one you answer; a
+wrong number would deliver your customers' messages to a stranger. Set it to
+`''` and WhatsApp opens and asks the sender which chat to use instead.
 
 The visit times, the occasions, and the delivery rule (free from ₹5,000,
 otherwise ₹250) are in `booking`, just below it.
@@ -69,8 +69,8 @@ otherwise ₹250) are in `booking`, just below it.
 Everything below is in `js/data.js`.
 
 1. **Store details** — `store`: address, hours, phone and email are made-up
-   placeholders, and `whatsapp` is empty. Bookings reach you only once
-   `whatsapp` holds your number.
+   placeholders. `whatsapp` is the number bookings are sent to; check that it
+   is right.
 2. **Products and prices** — `looks`, `silks`, `rack`, `bridal`: names and
    prices are sample values.
 3. **Photos** — every photo is a free Unsplash image and a stand-in for your own.

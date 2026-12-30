@@ -287,20 +287,18 @@
       ]
     },
 
-    /* DUMMY store details: replace all four before the site goes live. */
+    /* DUMMY address, hours, phone and email: replace all four before the site goes live. */
     store: {
       address: ['No. 12, Silk Bazaar Road, 1st Floor', 'Bengaluru, Karnataka 560001'],
       hours: 'Open every day \u00B7 10 am to 9 pm',
       phone: '+91 98765 43210',
       email: 'hello@nammavastrika.example',
 
-      /* The WhatsApp number that receives bookings: country code first, for
-         example '919876543210' for an Indian number. It is left empty on
-         purpose: a made-up number here would send your customers' messages to
-         whoever owns it. While it is empty, the booking buttons still open
-         WhatsApp and the sender chooses the chat, so you can try them on
-         yourself. */
-      whatsapp: ''
+      /* The WhatsApp number that receives bookings: digits only, country code
+         first (91 for India, then the ten-digit number). Every booking button
+         messages this number, so it must be one you answer. Set it to '' and
+         the buttons open WhatsApp and let the sender choose the chat instead. */
+      whatsapp: '918974563210'
     },
 
     /* --------------------------------------------------- book on WhatsApp */
